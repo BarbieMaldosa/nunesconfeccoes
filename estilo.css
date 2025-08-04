@@ -26,3 +26,8 @@ h2 {
     background-color: #141A46;
 
 }
+
+.card:hover {
+    transform: scale(1.03);
+    transition: 0.3s ease;
+}

@@ -32,10 +32,10 @@
             </div>
         </div>
     </nav>
-    <form>
+    <form onsubmit="return enviarMensagem()">
         <div class="container">
             <label class="form-label">Nome:</label>
-            <input type="email" class="form-control">
+            <input type="text" class="form-control">
             <div class="mb-3">
                 <label class="form-label">Email:</label>
                 <input type="email" class="form-control" placeholder="nome@email.com">
@@ -50,10 +50,17 @@
             <div class="mb-3">
                 <label for="exampleFormControlTextarea1" class="form-label">Escreva a sua mensagem:</label>
                 <textarea class="form-control" rows="3"></textarea>
-                <a class="btn btn-primary" href="pag1.html" role="Enviar mensagem">Enviar mensagem</a>
+                <button type="submit" class="btn btn-primary">Enviar mensagem</button>
                 <input class="btn btn-primary" type="reset" value="Cancelar mensagem">
             </div>
         </div>
+        <script>
+            function enviarMensagem() {
+                alert('Mensagem enviada com sucesso!');
+                window.location.href = 'pag1.html'; // Redireciona para a página inicial
+                return false; // Impede o envio padrão para evitar reload
+            }
+        </script>
     </form>
     <br>
     <hr>
@@ -64,6 +71,10 @@
             <a href="#" style="color: white; text-decoration: none; margin: 0 10px;">Facebook</a>
         </p>
     </footer>
+    <a href="#" class="btn btn-secondary position-fixed bottom-0 end-0 m-3" title="Voltar ao topo">
+        ↑
+    </a>
+
 
 </body>
 
